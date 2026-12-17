@@ -1,5 +1,9 @@
 # SINTA COMPASS
 
+**[Open SINTA COMPASS](https://electives-final-project.onrender.com/)** · [Print the campus poster](https://electives-final-project.onrender.com/poster)
+
+<a href="https://electives-final-project.onrender.com/"><img src="docs/sinta-compass-qr.png" width="205" height="205" alt="Scan to open the SINTA COMPASS student guides"></a>
+
 The **Centralized Online Manual for Procedures and Student Services** helps students at PUP Santa Maria, Bulacan plan a campus office visit. A student who loses an ID, for example, can search for “lost ID” and open one guide to see which office to visit, what to bring, what the replacement costs, and how long processing takes.
 
 Group 2 built the manual for the BSIT pilot in ELEC IT-FE1. Its goal is for a student to find the right guide in under one minute, starting from a single campus QR code or web address.
