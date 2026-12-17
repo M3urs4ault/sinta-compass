@@ -41,7 +41,8 @@ Use one object per service in the JSON array. Double-quote text and field names.
 | warnings | Array of office reminders, exceptions and deadlines. |
 | redirects | Array such as [{"label":"Book an Appointment","linkKey":"appointment"}]. Use a key in links.json. |
 | contributedBy | Guide contributor (person or group), or an empty string. |
-| status | draft, for review, or approved. Only approved guides appear in the normal directory. |
+| status | draft, for review, or approved. Approved guides are public. Drafts are preview-only. |
+| pilot | Optional boolean. Set to true to share a guide with status “for review” publicly with a pending approval notice. Omit or remove this field to withdraw it from the pilot. Remove it when recording approval. |
 | priority | Number. Smaller numbers appear first. The first three visible guides get quick-access cards. Equal values keep file order. |
 | keywords | Array of student search terms and abbreviations. Avoid personal information. |
 | lastVerified, approvedBy | Use null until signed, then YYYY-MM-DD and the approving office name. |

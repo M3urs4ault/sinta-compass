@@ -59,6 +59,7 @@
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "new identification card",
@@ -106,6 +107,7 @@
     ],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "stolen ID",
@@ -150,6 +152,7 @@
     "redirects": [],
     "contributedBy": "Group 2",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "absence",
@@ -171,7 +174,7 @@
       "You must have at least one year of residency in Santa Maria.",
       "You must normally be unenrolled this semester. See the exceptions below."
     ],
-    "location": "Admission and Registration Office and Office of the Director. [NEEDS CONFIRMATION] Exact rooms.",
+    "location": "Admission and Registration Office and Office of the Director. Exact rooms: [NEEDS CONFIRMATION]",
     "personToLookFor": "Dr. Arman D.C. Santos, Campus Director, through Dr. Gregorio A. Reyes",
     "requirements": [
       "Formal request letter addressed to the Campus Director through Dr. Gregorio A. Reyes",
@@ -201,6 +204,7 @@
     ],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "LOA",
@@ -256,6 +260,7 @@
     ],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "certificate",
@@ -303,6 +308,7 @@
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "reserve",
@@ -346,6 +352,7 @@
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "ACE form",
@@ -387,6 +394,7 @@
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "ACE form",
@@ -407,7 +415,7 @@
     "prerequisites": [
       "None."
     ],
-    "location": "[NEEDS CONFIRMATION] Exact submission location.",
+    "location": "Submission location: [NEEDS CONFIRMATION]",
     "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro",
     "requirements": [
       "Certificate of Registration (COR)",
@@ -429,6 +437,7 @@
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "graduating",
@@ -488,11 +497,12 @@
     ],
     "warnings": [
       "Routine services include blood pressure checks and medicines for pain, colds, coughs and allergies. Ask clinic staff what is appropriate.",
-      "[NEEDS CONFIRMATION] Clinic staff should verify the ambulance and family notification procedure for severe emergencies. Do not delay emergency care for paperwork."
+      "Do not delay emergency care for paperwork. Ambulance and family notification procedures: [NEEDS CONFIRMATION]"
     ],
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
+    "pilot": true,
     "priority": 100,
     "keywords": [
       "medicine",

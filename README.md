@@ -12,7 +12,7 @@ Group 2 built the manual for the BSIT pilot in ELEC IT-FE1. Its goal is for a st
 
 ## Pilot coverage and review status
 
-The collection covers 12 services across seven offices. Ten procedures await office review. Freshman admission and general clearance are drafts awaiting procedure details. The public directory displays a guide once its office signs off and a collaborator marks it approved.
+The collection covers 12 services across seven offices. Ten procedures await office review. Freshman admission and general clearance are drafts awaiting procedure details. Students can use the ten pilot guides while office approval is pending. Each carries an approval notice.
 
 | Campus office | Services in the pilot |
 | --- | --- |
@@ -42,11 +42,11 @@ python -m pip install -r requirements.txt
 python -m flask --app app run
 ```
 
-Open http://127.0.0.1:5000/. The public view shows the campus offices until guides receive approval. For a local team review, stop the server, set `SINTA_REVIEW=1` in the environment (`export SINTA_REVIEW=1` in Bash or `$env:SINTA_REVIEW="1"` in PowerShell), restart it and open http://127.0.0.1:5000/?preview=true. Keep review mode on a local test machine.
+Open http://127.0.0.1:5000/. The public view includes approved guides and selected pilot guides. For a local team review, stop the server, set `SINTA_REVIEW=1` in the environment (`export SINTA_REVIEW=1` in Bash or `$env:SINTA_REVIEW="1"` in PowerShell), restart it and open http://127.0.0.1:5000/?preview=true. Keep review mode on a local test machine.
 
 ## How the combined app works
 
-- Flask reads data/guides.json and supplies approved entries at /api/guides. The frontend searches and filters these entries locally. /api/offices lists every office even when no guides are approved.
+- Flask reads data/guides.json and supplies approved and selected pilot entries at /api/guides. The frontend searches and filters these entries locally. /api/offices lists every office even when no guides are approved.
 - /api/links supplies partner destinations from data/links.json.
 - /poster displays the printable QR poster. It requires a permanent siteUrl before printing.
 - Edit guide content using [the content guide](docs/content-guide.md) and record signed approvals in [the validation log](docs/validation-log.md).

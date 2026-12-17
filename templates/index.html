@@ -7,7 +7,7 @@
     <title>SINTA COMPASS | PUP Santa Maria</title>
     <link rel="icon" href="{{ url_for('static', filename='images/pup-seal.png') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='site.css') }}" />
-    <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+    <script defer src="{{ url_for('static', filename='app.js', v='pilot1') }}"></script>
   </head>
   <body id="home" data-preview="{{ 'true' if preview else 'false' }}">
     <a class="skip" href="#directory">Skip to service guides</a>
@@ -61,6 +61,11 @@
           </div>
         </div>
       </section>
+      <p id="pilot" class="notice" hidden>
+        <strong>Pilot guides are awaiting office approval.</strong>
+        These steps are based on existing campus procedures. Confirm requirements,
+        fees and deadlines with the office before you apply.
+      </p>
       <section class="finder" aria-labelledby="search-heading">
         <h2 id="search-heading">Search campus service procedures</h2>
         <form id="searchform" role="search">

@@ -66,13 +66,18 @@ function destination(key, label, full = false) {
     );
   return node;
 }
+function studentText(value) {
+  if (preview) return value;
+  return value.replace("[NEEDS CONFIRMATION]", "Please confirm with the office.");
+}
+
 function addField(panel, label, value, type) {
   panel.append(el("h4", label));
   if (Array.isArray(value)) {
     const list = el(type || "ul");
-    for (const line of value) list.append(el("li", line));
+    for (const line of value) list.append(el("li", studentText(line)));
     panel.append(list);
-  } else panel.append(el("p", value));
+  } else panel.append(el("p", studentText(value)));
 }
 function content(g) {
   const p = el("div", undefined, "panel");
@@ -83,7 +88,7 @@ function content(g) {
   addField(p, "Person to look for", g.personToLookFor);
   addField(p, "Requirements checklist", g.requirements);
   addField(p, "Fees and processing time", "Price: " + g.price);
-  p.append(el("p", "Processing time: " + g.processingTime));
+  p.append(el("p", "Processing time: " + studentText(g.processingTime)));
   addField(p, "Step-by-step process", g.steps, "ol");
   const warning = el("div", undefined, "warning");
   addField(warning, "Important reminders", g.warnings);
@@ -149,7 +154,11 @@ function makeCard(g) {
   glyph.setAttribute("aria-hidden", "true");
   const text = el("span");
   text.append(el("strong", g.title), el("span", g.office, "tag"));
-  if (preview) text.append(el("small", g.status, "review-status"));
+  if (g.status === "for review" && g.pilot) {
+    text.append(el("small", "Pending office approval", "review-status"));
+  } else if (preview) {
+    text.append(el("small", g.status, "review-status"));
+  }
   const arrow = el("span", "+", "arrow");
   arrow.setAttribute("aria-hidden", "true");
   button.append(glyph, text, arrow);
@@ -207,9 +216,9 @@ async function start() {
     readJSON("offices"),
   ]);
   links = config;
-  guides = all
-    .filter((g) => preview || g.status === "approved")
-    .sort((a, b) => a.priority - b.priority);
+  // Flask applies the publication rules and priority order before responding.
+  guides = all;
+  $("#pilot").hidden = preview || !guides.some((g) => g.status === "for review");
   $("#preview").hidden = !preview;
   if (!guides.length) {
     $(".finder").hidden = true;

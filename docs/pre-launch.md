@@ -4,7 +4,7 @@
 - [ ] Obtain OSS approval for the Excuse Letter guide.
 - [ ] Have the grammarian review every guide.
 - [ ] Print each completed guide, obtain office signatures, record evidence in the validation log, and enter verified dates and approving offices.
-- [ ] Confirm only signed guides appear in the public listing, search, quick access and deep links.
+- [ ] Check that pilot guides display a pending approval notice and drafts stay hidden in search, quick access and deep links.
 - [ ] Set priority from the BSIT survey results. Check the first three quick-access services.
 - [ ] Test partner links and feedback using the weekly link checklist.
 - [ ] Confirm keyboard operation, screen-reader labels, visible focus and readable printed sheets.

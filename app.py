@@ -28,7 +28,12 @@ def index():
 @app.get("/api/guides")
 def guide_list():
     review = preview_enabled()
-    guides = [g for g in read_json("guides.json") if review or g["status"] == "approved"]
+    # Only procedures explicitly selected for the pilot can appear before approval.
+    guides = [
+        g for g in read_json("guides.json")
+        if review or g["status"] == "approved"
+        or (g["status"] == "for review" and g.get("pilot") is True)
+    ]
     return sorted(guides, key=lambda g: g["priority"])
 
 
