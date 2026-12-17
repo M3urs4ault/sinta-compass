@@ -1,7 +1,7 @@
 # BSIT pilot pre-launch checklist
 
-- [ ] Obtain missing office details, including the meaning of “statement of lost.” Confirm clinic emergency wording with clinic staff.
-- [ ] Complete Group 2's Excuse Letter guide and obtain OSS approval.
+- [ ] Obtain missing office details, including missing fees, processing times and locations. Confirm clinic emergency wording with clinic staff.
+- [ ] Obtain OSS approval for the Excuse Letter guide.
 - [ ] Have the grammarian review every guide.
 - [ ] Print each completed guide, obtain office signatures, record evidence in the validation log, and enter verified dates and approving offices.
 - [ ] Confirm only signed guides appear in the public listing, search, quick access and deep links.
@@ -10,4 +10,4 @@
 - [ ] Confirm keyboard operation, screen-reader labels, visible focus and readable printed sheets.
 - [ ] Check 360–414px phone layouts on Android Chrome and iOS Safari, plus tablet and desktop Chrome, Edge and Firefox.
 - [ ] Ask the survey respondents to locate a service without coaching. Time each attempt against the under-one-minute goal. Record anonymous results, fix problems and retest.
-- [ ] Verify the permanent GitHub Pages address and fallback text. Complete physical QR tests on at least three phones before posting.
+- [ ] Verify the Render homepage address and fallback text. Complete physical QR tests on at least three phones before posting.

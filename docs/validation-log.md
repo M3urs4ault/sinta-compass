@@ -11,7 +11,8 @@ Add a row for each revision. Keep signed sheets in team-controlled storage. Link
 | Leave of Absence (LOA) | Registrar | | | | |
 | Certifications (Grades, GWA, Bonafide, Certified True Copy) | Registrar | | | | |
 | Request for Reservation of Campus Facilities | Administrative Office | | | | |
-| Changing/Adding Subject | Academic Office | | | | |
+| Adding a Subject | Academic Office | | | | |
+| Changing a Subject or Schedule | Academic Office | | | | |
 | Overload of Subjects | Academic Office | | | | |
 | Application for General Clearance | Accounting Office | | | | |
 | Clinic Consultation (Non-Emergency and Emergency) | Clinic | | | | |

@@ -12,7 +12,7 @@ Group 2 built the manual for the BSIT pilot in ELEC IT-FE1. Its goal is for a st
 
 ## Pilot coverage and review status
 
-The seed collection covers 11 services across seven offices. Six entries contain gathered procedures for office review. Five await content validation. The public directory displays a guide once its office signs off and a collaborator marks it approved.
+The collection covers 12 services across seven offices. Ten procedures await office review. Freshman admission and general clearance are drafts awaiting procedure details. The public directory displays a guide once its office signs off and a collaborator marks it approved.
 
 | Campus office | Services in the pilot |
 | --- | --- |
@@ -24,9 +24,9 @@ The seed collection covers 11 services across seven offices. Six entries contain
 | Accounting Office | General clearance |
 | Clinic | Emergency and non-emergency consultation |
 
-## Run the Flask integration branch
+## Run the Flask app
 
-This branch serves the main frontend and the guide API from one Flask process. GitHub Pages continues to use the separate main branch.
+Flask serves the [student homepage](https://electives-final-project.onrender.com/) and the guide API together. The [printable poster](https://electives-final-project.onrender.com/poster) links students to the homepage.
 
 From this repository folder, create a Python virtual environment and activate it:
 

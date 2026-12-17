@@ -4,19 +4,30 @@
     "title": "Freshman Admission / PUPCET Application",
     "office": "Admission & Registration Section",
     "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
+    "prerequisites": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "location": "[NEEDS CONFIRMATION]",
     "personToLookFor": "[NEEDS CONFIRMATION]",
-    "requirements": ["[NEEDS CONFIRMATION]"],
+    "requirements": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "[NEEDS CONFIRMATION]",
-    "steps": ["Content pending office validation"],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "steps": [
+      "Content pending office validation"
+    ],
+    "warnings": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "redirects": [],
     "contributedBy": "",
     "status": "draft",
     "priority": 100,
-    "keywords": ["entrance exam", "admissions"],
+    "keywords": [
+      "entrance exam",
+      "admissions"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -24,27 +35,39 @@
     "id": "new-id",
     "title": "Application for New ID",
     "office": "Office of Student Services (OSS)",
-    "audience": "Students applying for a new identification card.",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "[NEEDS CONFIRMATION]",
+    "audience": "Transferees, shiftees and continuing students who need to update their details or replace a damaged or defective ID.",
+    "prerequisites": [
+      "None."
+    ],
+    "location": "PUP Santa Maria, ground floor, left wing.",
+    "personToLookFor": "Ms. Maybe Rose DG. Arevalo",
     "requirements": [
-      "Application for New Identification Card form",
-      "Files with your e-signature. [NEEDS CONFIRMATION] Ask OSS for the full file list."
+      "Current registration card from PUPSIS",
+      "Completed Application for New/Replacement Identification Card from OSS"
     ],
     "price": "Free",
-    "processingTime": "[NEEDS CONFIRMATION]",
+    "processingTime": "5 minutes",
     "steps": [
-      "Get the upload folder from your section.",
-      "Upload your files one at a time with your e-signature.",
-      "Fill out the Application for New Identification Card form."
+      "Submit your completed application to the Office of Student Services (OSS).",
+      "Obtain approval from the Office of the Director of OSS.",
+      "Return to OSS for processing and issuance of your ID.",
+      "Sign the OSS logbook."
     ],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "warnings": [
+      "Speak respectfully to the staff."
+    ],
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
     "priority": 100,
-    "keywords": ["student card", "identification"],
+    "keywords": [
+      "new identification card",
+      "damaged ID",
+      "defective ID",
+      "update information",
+      "transferee",
+      "shiftee"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -52,24 +75,28 @@
     "id": "lost-id-replacement",
     "title": "Lost ID Replacement",
     "office": "Office of Student Services (OSS)",
-    "audience": "Students replacing a lost identification card.",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "[NEEDS CONFIRMATION]",
+    "audience": "Students whose ID was lost or stolen.",
+    "prerequisites": [
+      "Obtain an affidavit of loss."
+    ],
+    "location": "PUP Santa Maria, ground floor, left wing.",
+    "personToLookFor": "Ms. Maybe Rose DG. Arevalo",
     "requirements": [
-      "PUP Sinta ticket",
-      "Application for Duplicate Copy of Lost Identification Card (ID) form"
+      "Current registration card from the Admission Office",
+      "Application for Replacement of Lost Identification Card form from OSS",
+      "Affidavit of loss from a lawyer",
+      "Official receipt from the Cashier’s Office after payment"
     ],
     "price": "₱150",
-    "processingTime": "OSS encoding takes about 5 minutes. PUP Main has no estimated printing time.",
+    "processingTime": "2 days, 2 hours and 9 minutes",
     "steps": [
-      "Get a ticket in PUP Sinta.",
-      "Complete the duplicate ID form from OSS.",
-      "Use the upload folder provided by OSS."
+      "Submit your affidavit of loss and completed replacement form to OSS.",
+      "Pay the replacement fee at the Cashier’s Office.",
+      "Present the official receipt to OSS for processing and issuance of your replacement ID.",
+      "Sign the OSS logbook."
     ],
     "warnings": [
-      "[NEEDS CONFIRMATION] Campus issues a temporary ID while PUP Main processes the official ID. Confirm this arrangement with OSS.",
-      "If you lost the temporary ID, OSS requires a “statement of lost” to claim the official ID. [NEEDS CONFIRMATION] Ask OSS what the statement must contain."
+      "Speak respectfully to the staff."
     ],
     "redirects": [
       {
@@ -80,7 +107,12 @@
     "contributedBy": "",
     "status": "for review",
     "priority": 100,
-    "keywords": ["missing card", "duplicate"],
+    "keywords": [
+      "stolen ID",
+      "lost identification card",
+      "affidavit of loss",
+      "duplicate ID"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -88,20 +120,45 @@
     "id": "excuse-letter",
     "title": "Excuse Letter Request",
     "office": "Office of Student Services (OSS)",
-    "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
+    "audience": "Students who need OSS to validate an absence before submitting an excuse slip to their professors.",
+    "prerequisites": [
+      "File a PUP SINTA ticket before visiting OSS.",
+      "Have OSS validate your documents before submitting the slip to your professors."
+    ],
+    "location": "From the main entrance, go left and continue straight to the last room near the clinic. OSS is open Tuesday to Friday, 8 AM to 5 PM, with lunch from noon to 1 PM.",
     "personToLookFor": "[NEEDS CONFIRMATION]",
-    "requirements": ["[NEEDS CONFIRMATION]"],
+    "requirements": [
+      "Two printed excuse letters signed by you and your parent or guardian",
+      "Two photocopies of your parent’s or guardian’s valid ID with three sample signatures",
+      "Two photocopies of your medical certificate or other official supporting proof"
+    ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "[NEEDS CONFIRMATION]",
-    "steps": ["Content pending office validation"],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "steps": [
+      "In the PUP SINTA Service Catalog, select PUP Campuses – Office of the Student Services. Choose your campus and select Consultation Services under Type of Services.",
+      "Select your client type. Set Ticket Category to Concern and enter “Excuse Letter” in Description. Complete all required fields, select Place Request, then Submit Request.",
+      "Use the official PDF template shared in your class group chat. In paragraph one, give the reason and dates of your absence. Briefly explain the circumstances in paragraph two. Sign the letter and have your parent or guardian sign it.",
+      "Have your parent or guardian sign three times beside the printed copy of their valid ID.",
+      "Attach proof appropriate to your absence, such as a medical certificate, event endorsement or official documentation of university representation, scholarship obligations or an authorized family emergency.",
+      "Check your ticket, signatures, details and copies. Submit the physical documents at OSS and confirm your SINTA request.",
+      "Collect your OSS-issued excuse slip and submit it to your professors."
+    ],
+    "warnings": [
+      "Submit within seven days of the absence. Late submissions are rejected.",
+      "Faculty members accept only the validated OSS slip."
+    ],
     "redirects": [],
     "contributedBy": "Group 2",
-    "status": "draft",
+    "status": "for review",
     "priority": 100,
-    "keywords": [],
+    "keywords": [
+      "absence",
+      "absent",
+      "excuse slip",
+      "medical certificate",
+      "absence validation",
+      "guardian"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -109,27 +166,28 @@
     "id": "leave-of-absence",
     "title": "Leave of Absence (LOA)",
     "office": "Registrar",
-    "audience": "Students applying for a break from their studies.",
+    "audience": "Students requesting a leave of absence for the current semester.",
     "prerequisites": [
-      "You must usually be unenrolled this semester. See the exceptions below."
+      "You must have at least one year of residency in Santa Maria.",
+      "You must normally be unenrolled this semester. See the exceptions below."
     ],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "[NEEDS CONFIRMATION]",
+    "location": "Admission and Registration Office and Office of the Director. [NEEDS CONFIRMATION] Exact rooms.",
+    "personToLookFor": "Dr. Arman D.C. Santos, Campus Director, through Dr. Gregorio A. Reyes",
     "requirements": [
-      "At least one year of residency in Santa Maria.",
-      "A letter to the Director through the designated reviewing officer. Ask for the sample format."
+      "Formal request letter addressed to the Campus Director through Dr. Gregorio A. Reyes",
+      "Explanation of the reason for your leave in the letter"
     ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "Citizen’s Charter estimate: 2 working days, 7 hours and 40 minutes.",
     "steps": [
-      "Prepare your letter for the Office of the Director. The Admission Registration Office is also involved.",
-      "Get the Director’s approval first.",
-      "The reviewing officer forwards the approved request to PUP Main for tagging.",
-      "Check that the leave appears in PUPSIS."
+      "Address your letter to Dr. Arman D.C. Santos through Dr. Gregorio A. Reyes. State your intention to take leave and explain why.",
+      "Submit the letter to the Office of the Director and wait for approval.",
+      "Give the approved letter to Dr. Gregorio A. Reyes for endorsement to the main office.",
+      "Wait for the main office to record your leave. Check the PUP Student Information System (PUPSIS) for your updated LOA status."
     ],
     "warnings": [
       "Leave is valid for one year.",
-      "If already enrolled, you may apply for health or financial reasons. Explain your situation in the letter."
+      "If you are already enrolled, you may apply for health concerns, financial difficulties or other valid circumstances. Explain your situation in the letter."
     ],
     "redirects": [
       {
@@ -144,7 +202,13 @@
     "contributedBy": "",
     "status": "for review",
     "priority": 100,
-    "keywords": ["LOA", "leave"],
+    "keywords": [
+      "LOA",
+      "leave",
+      "Admission and Registration Office",
+      "Director",
+      "residency"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -152,15 +216,34 @@
     "id": "certifications",
     "title": "Certifications (Grades, GWA, Bonafide, Certified True Copy)",
     "office": "Registrar",
-    "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "[NEEDS CONFIRMATION]",
-    "requirements": ["[NEEDS CONFIRMATION]"],
-    "price": "[NEEDS CONFIRMATION]",
-    "processingTime": "[NEEDS CONFIRMATION]",
-    "steps": ["Content pending office validation"],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "audience": "Students requesting a certification of grades, GWA, bonafide status or a certified true copy.",
+    "prerequisites": [
+      "[NEEDS CONFIRMATION]"
+    ],
+    "location": "Campus Registrar, ground floor, left wing. The cashier is in the right wing of the same building.",
+    "personToLookFor": "Mr. Edgardo R. Tanedo, Carina C. Bernardo, Clariza DG. Caadiang or Ephraim E. Gabriel",
+    "requirements": [
+      "Letter of inquiry naming the document and its purpose",
+      "Service fee",
+      "Documentary stamp",
+      "Original transaction receipt after payment"
+    ],
+    "price": "₱150",
+    "processingTime": "12 minutes",
+    "steps": [
+      "Enter your name, year, course, arrival time and signature in the Campus Registrar’s logbook.",
+      "Submit your letter for signature and stamping.",
+      "When directed, take the approved letter to the cashier in the right wing.",
+      "Present the letter and pay ₱150.",
+      "Collect your stamped receipt.",
+      "Return to the Campus Registrar and submit the receipt.",
+      "Wait while staff verify the receipt and queue your request.",
+      "Collect the document."
+    ],
+    "warnings": [
+      "You can bring a handwritten letter or ask inside the Registrar’s Office for a form to fill in with your name, section and purpose.",
+      "Speak respectfully to staff."
+    ],
     "redirects": [
       {
         "label": "Book an Appointment",
@@ -172,9 +255,16 @@
       }
     ],
     "contributedBy": "",
-    "status": "draft",
+    "status": "for review",
     "priority": 100,
-    "keywords": [],
+    "keywords": [
+      "certificate",
+      "bona fide",
+      "grade weighted average",
+      "GWA",
+      "CTC",
+      "registrar"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -182,47 +272,130 @@
     "id": "facility-reservation",
     "title": "Request for Reservation of Campus Facilities",
     "office": "Administrative Office",
-    "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
+    "audience": "Students reserving a campus facility for a class activity.",
+    "prerequisites": [
+      "Obtain a Permission to Conduct an Activity letter approved by the Campus Director and the Head of Student Services."
+    ],
+    "location": "Start at OSS on the ground floor, left of the entrance, in the room after the clinic.",
     "personToLookFor": "Sir Joey Tigas, Facility Management Officer",
-    "requirements": ["[NEEDS CONFIRMATION]"],
+    "requirements": [
+      "Name of the requester or representative",
+      "Organization or section",
+      "Purpose of the activity",
+      "Facility and any equipment needed",
+      "Date and time",
+      "Name of the professor in charge",
+      "Approved concept paper or letter"
+    ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "[NEEDS CONFIRMATION]",
-    "steps": ["Content pending office validation"],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "steps": [
+      "Ask OSS for the facility request letter or form template.",
+      "Complete the form with the event details and get the approval and signature of the professor in charge.",
+      "Take the form to the Facilities Management Officer for review and signature. The Administrative and Head of Facilities Office is on the ground floor, right of the entrance, before the Faculty Room.",
+      "Request the Campus Director’s signature at the Administrative Aide window next to the Cashier, left of the Administrative Office. Retrieve your signed form.",
+      "Submit a photocopy for the office to record the event on the campus calendar. Keep the original."
+    ],
+    "warnings": [
+      "Submit at least one week before the event. Slots are limited and several offices must sign.",
+      "The reservation is complete only after the signed form has been recorded."
+    ],
     "redirects": [],
-    "contributedBy": "Sharlene",
-    "status": "draft",
+    "contributedBy": "",
+    "status": "for review",
     "priority": 100,
-    "keywords": [],
+    "keywords": [
+      "reserve",
+      "event",
+      "venue",
+      "equipment",
+      "class activity",
+      "facility request"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
   {
     "id": "change-subject",
-    "title": "Changing/Adding Subject",
+    "title": "Changing a Subject or Schedule",
     "office": "Academic Office",
-    "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro",
+    "audience": "Regular and irregular students who need to change their class schedule or switch subjects.",
+    "prerequisites": [
+      "Apply within the one-month adjustment period."
+    ],
+    "location": "Start at the Faculty Room. Then go to the Academic Office, inside the Administrative Office on the ground floor, right of the entrance.",
+    "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro or the Director or Head of Academic Program",
     "requirements": [
       "Certificate of Registration (COR)",
-      "Application for Change of Enrollment (ACE) form from PUPSIS"
+      "Completed ACE form for Change of Schedule / Subject, available on PUPSIS or pup.edu.ph",
+      "Exact cash or proof of free tuition under RA 10931",
+      "Exact course code and target schedule"
     ],
-    "price": "[NEEDS CONFIRMATION]",
-    "processingTime": "The branch can process the request directly. [NEEDS CONFIRMATION] Ask for the current turnaround time.",
+    "price": "₱30, waived with proof of free tuition under RA 10931",
+    "processingTime": "Up to 5 days and 35 minutes",
     "steps": [
-      "Download the ACE form from PUPSIS.",
-      "Prepare your COR and completed ACE form for the Academic Office during the adjustment period."
+      "Get the receiving faculty member’s signature on the ACE form for release and acceptance. The Faculty Room is on the ground floor, right of the entrance, after the Administrative and Head of Facilities Office. Allow up to 5 days.",
+      "At the Academic Office, present your ACE form and COR to the Director or Head of Academic Program for evaluation, signature and tagging. Allow about 15 minutes.",
+      "At the Cashier window left of the Administrative Office, present your form and pay ₱30. If covered by RA 10931, have your form validated instead. Collect your official receipt if you paid. Allow about 10 minutes.",
+      "Return the original signed ACE form to the Director or Head of Academic Program at the Academic Office. They forward it to the Registrar for enrollment. Allow 5 to 10 minutes."
     ],
-    "warnings": ["Apply during the adjustment period only (about one month)."],
+    "warnings": [
+      "Use the Change of Schedule / Subject form. Using the adding form means repeating the signatures. Start early to allow time for faculty approval.",
+      "The request is complete only after you submit the original signed form for recording."
+    ],
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
     "priority": 100,
-    "keywords": ["ACE Form", "change schedule", "enrollment"],
+    "keywords": [
+      "ACE form",
+      "change of enrollment",
+      "Change of Schedule / Subject",
+      "COR",
+      "change subject",
+      "adjustment period"
+    ],
+    "lastVerified": null,
+    "approvedBy": null
+  },
+  {
+    "id": "add-subject",
+    "title": "Adding a Subject",
+    "office": "Academic Office",
+    "audience": "Regular and irregular students who need to add a subject to their current load.",
+    "prerequisites": [
+      "Apply within the one-month adjustment period."
+    ],
+    "location": "Academic Office, inside the Administrative Office on the ground floor, right of the entrance.",
+    "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro or the Director or Head of Academic Program",
+    "requirements": [
+      "Certificate of Registration (COR)",
+      "Completed ACE form for Adding of Subject, available on PUPSIS or pup.edu.ph",
+      "Exact cash or proof of free tuition under RA 10931"
+    ],
+    "price": "₱30, waived with proof of free tuition under RA 10931",
+    "processingTime": "About 35 minutes",
+    "steps": [
+      "At the Academic Office, present your ACE form and COR to the Director or Head of Academic Program for evaluation, signature and tagging. Allow about 15 minutes.",
+      "At the Cashier window left of the Administrative Office, present your form and pay ₱30. If covered by RA 10931, have your form validated instead. Collect your official receipt if you paid. Allow about 10 minutes.",
+      "Return the original signed ACE form to the Director or Head of Academic Program at the Academic Office. They forward it to the Registrar for enrollment. Allow 5 to 10 minutes."
+    ],
+    "warnings": [
+      "Apply early and use the Adding of Subject form. The branch handles this request directly.",
+      "The request is complete only after you submit the original signed form for recording."
+    ],
+    "redirects": [],
+    "contributedBy": "",
+    "status": "for review",
+    "priority": 100,
+    "keywords": [
+      "ACE form",
+      "change of enrollment",
+      "Adding of Subject",
+      "COR",
+      "add subject",
+      "adjustment period"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -231,23 +404,36 @@
     "title": "Overload of Subjects",
     "office": "Academic Office",
     "audience": "Graduating students with back subjects.",
-    "prerequisites": ["Apply during the adjustment period."],
-    "location": "[NEEDS CONFIRMATION]",
-    "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro",
-    "requirements": ["COR", "Overload form", "ACE form for adding subjects"],
-    "price": "[NEEDS CONFIRMATION]",
-    "processingTime": "Branch processing for up to 6 units is usually quick. For 9 units, timing depends on Main.",
-    "steps": [
-      "Prepare the forms for the Academic Office during the adjustment period.",
-      "The branch can process up to 6 units. A 9-unit overload requires approval from PUP Main.",
-      "Check that the approved change appears in PUPSIS."
+    "prerequisites": [
+      "None."
     ],
-    "warnings": ["Processing may continue after the adjustment period."],
+    "location": "[NEEDS CONFIRMATION] Exact submission location.",
+    "personToLookFor": "Ms. Merbert “Ambeth” Rose H. Casimiro",
+    "requirements": [
+      "Certificate of Registration (COR)",
+      "Overload form",
+      "ACE form for adding subjects (6 or 9 units)"
+    ],
+    "price": "Free",
+    "processingTime": "The branch processes 6 units quickly. For 9 units, timing depends on approval from PUP Main.",
+    "steps": [
+      "Prepare your COR, overload form and ACE form for the requested units.",
+      "During the adjustment period, submit your documents to Ms. Merbert “Ambeth” Rose H. Casimiro.",
+      "The branch can process up to 6 units. A 9-unit request needs approval from PUP Main.",
+      "Wait for processing and check that the overload appears in PUPSIS."
+    ],
+    "warnings": [
+      "Only graduating students with back subjects may apply.",
+      "Apply during the one-month adjustment period. Processing may extend beyond it."
+    ],
     "redirects": [],
     "contributedBy": "",
     "status": "for review",
     "priority": 100,
-    "keywords": ["graduating", "units"],
+    "keywords": [
+      "graduating",
+      "units"
+    ],
     "lastVerified": null,
     "approvedBy": null
   },
@@ -256,14 +442,22 @@
     "title": "Application for General Clearance",
     "office": "Accounting Office",
     "audience": "[NEEDS CONFIRMATION]",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
+    "prerequisites": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "location": "[NEEDS CONFIRMATION]",
     "personToLookFor": "[NEEDS CONFIRMATION]",
-    "requirements": ["[NEEDS CONFIRMATION]"],
+    "requirements": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "[NEEDS CONFIRMATION]",
-    "steps": ["Content pending office validation"],
-    "warnings": ["[NEEDS CONFIRMATION]"],
+    "steps": [
+      "Content pending office validation"
+    ],
+    "warnings": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "redirects": [],
     "contributedBy": "",
     "status": "draft",
@@ -277,10 +471,14 @@
     "title": "Clinic Consultation (Non-Emergency and Emergency)",
     "office": "Clinic",
     "audience": "Students seeking emergency or non-emergency care.",
-    "prerequisites": ["[NEEDS CONFIRMATION]"],
+    "prerequisites": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "location": "[NEEDS CONFIRMATION]",
     "personToLookFor": "[NEEDS CONFIRMATION]",
-    "requirements": ["[NEEDS CONFIRMATION]"],
+    "requirements": [
+      "[NEEDS CONFIRMATION]"
+    ],
     "price": "[NEEDS CONFIRMATION]",
     "processingTime": "[NEEDS CONFIRMATION]",
     "steps": [
