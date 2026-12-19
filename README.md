@@ -8,6 +8,23 @@ The **Centralized Online Manual for Procedures and Student Services** helps stud
 
 Group 2 built the manual for the BSIT pilot in ELEC IT-FE1. Its goal is for a student to find the right guide in under one minute, starting from a single campus QR code or web address.
 
+## From a search to an office visit
+
+[Jeremy Adduru](https://github.com/M3urs4ault) was Group 2’s main programmer, working on the web interface and Flask backend. A key lesson was to decide which guides are public before the browser searches them. That keeps the same visibility rules in place whether a student types a keyword or filters by office.
+
+**Try it.** Search for `lost ID` and open the replacement guide. Check that the result names the Office of Student Services and shows the guide’s review status. Clear the search and filter by Registrar to check that the office filter works on its own.
+
+<details>
+<summary>Screenshot of the three-guide portfolio example</summary>
+
+![Searching for lost ID returns Lost ID replacement at the Office of Student Services](https://m3urs4ault.github.io/docs/sinta.png)
+
+[Try the local search example](https://m3urs4ault.github.io/#projects) or use the live app above for the full directory.
+
+</details>
+
+**Next improvement.** Show the date each office last verified its instructions so students can tell when a checklist was reviewed.
+
 ## What students can do
 
 - Search by service, office, keyword, or wording in the steps. Combine a search with an office filter to narrow the results.
